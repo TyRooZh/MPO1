@@ -6,7 +6,9 @@ public class Main {
         nif1.leer();
         System.out.println(nif1);
 
-        Nif nif2 = new Nif(12345678);
+        /*if nif2 = new Nif(12345678);
         System.out.println(nif2);
+
+         */
     }
 }
