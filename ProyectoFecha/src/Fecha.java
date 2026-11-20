@@ -69,5 +69,22 @@ public class Fecha {
             resultado = true;
         }
         return resultado;
+
+    }
+
+    public void diaSiguiente() {
+         dia++;
+         if(!fechaCorrecta()) {
+             dia = 1;
+             mes++;
+             if(!fechaCorrecta()) {
+                 mes = 1;
+                 anio++;
+             }
+         }
+    }
+
+    public String toString() {
+        return dia + " - "+mes+ " - "+anio;
     }
 }
